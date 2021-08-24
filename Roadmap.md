@@ -12,4 +12,4 @@
 
 - [ ] support code-block.
 
-- [] support i18n config.
+- [ ] support i18n config.
